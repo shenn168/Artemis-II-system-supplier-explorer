@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artemis II Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER
+       ═══════════════════════════════════════════════════════════ -->
+  <header id="app-header">
+    <div class="header-row">
+      <div class="brand">
+        <span class="brand-icon">🚀</span>
+        <h1>Artemis II Explorer</h1>
+      </div>
+      <button id="btn-sync" class="icon-btn" title="Sync online (stub)">⟳</button>
+    </div>
+
+    <!-- Search -->
+    <div class="search-wrap">
+      <input
+        type="search"
+        id="search-input"
+        placeholder="Search mission, systems, companies…"
+        autocomplete="off"
+      />
+      <span class="search-icon">🔍</span>
+    </div>
+
+    <!-- Filters -->
+    <div id="filter-bar" class="filter-bar"></div>
+
+    <!-- Breadcrumb -->
+    <nav id="breadcrumb" class="breadcrumb" aria-label="Breadcrumb"></nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       MAIN — two-panel layout (list + detail)
+       ═══════════════════════════════════════════════════════════ -->
+  <main id="main">
+    <!-- Left: Tree / List view -->
+    <section id="panel-list" class="panel">
+      <div id="view-toggle" class="view-toggle">
+        <button class="toggle-btn active" data-view="tree">🌲 Tree</button>
+        <button class="toggle-btn" data-view="list">☰ List</button>
+      </div>
+      <div id="tree-container" class="scroll-area"></div>
+      <div id="list-container" class="scroll-area hidden"></div>
+    </section>
+
+    <!-- Right: Detail panel -->
+    <section id="panel-detail" class="panel">
+      <div id="detail-content" class="scroll-area">
+        <div class="placeholder-msg">Select an item to view details</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════════ -->
+  <footer id="app-footer">
+    <span id="status-text">Loading dataset…</span>
+    <span id="dataset-version"></span>
+  </footer>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

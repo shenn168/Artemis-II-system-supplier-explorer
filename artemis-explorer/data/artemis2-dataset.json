@@ -1,0 +1,469 @@
+{
+  "meta": {
+    "dataset": "Artemis II",
+    "version": "1.0.0-sample",
+    "generated": "2025-07-01T00:00:00Z",
+    "description": "Bundled offline sample dataset for the Artemis II crewed lunar flyby mission."
+  },
+  "nodes": [
+    {
+      "id": "mission-artemis2",
+      "type": "mission",
+      "label": "Artemis II",
+      "description": "First crewed Artemis mission — a lunar flyby test of the Orion spacecraft and SLS Block 1 rocket with a four-person crew.",
+      "properties": {
+        "target_date": "2025-09 (NET)",
+        "crew_size": 4,
+        "destination": "Lunar free-return trajectory",
+        "duration_days": 10
+      },
+      "source": {
+        "name": "NASA Artemis II Overview",
+        "url": "https://www.nasa.gov/mission/artemis-ii/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "system-sls",
+      "type": "system",
+      "label": "Space Launch System (SLS) Block 1",
+      "description": "Heavy-lift launch vehicle providing 8.8 million pounds of thrust at liftoff to send Orion beyond low-Earth orbit.",
+      "properties": {
+        "thrust_lbf": 8800000,
+        "stages": 2,
+        "height_ft": 322
+      },
+      "source": {
+        "name": "NASA SLS Fact Sheet",
+        "url": "https://www.nasa.gov/reference/space-launch-system/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "system-orion",
+      "type": "system",
+      "label": "Orion Multi-Purpose Crew Vehicle",
+      "description": "Crew capsule and service module designed for deep-space missions, providing life support, propulsion, and re-entry capability.",
+      "properties": {
+        "crew_capacity": 4,
+        "habitable_volume_m3": 9.0
+      },
+      "source": {
+        "name": "NASA Orion Spacecraft",
+        "url": "https://www.nasa.gov/reference/orion-spacecraft/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "system-egss",
+      "type": "system",
+      "label": "Exploration Ground Systems (EGS)",
+      "description": "Ground infrastructure at Kennedy Space Center including the Mobile Launcher, Vehicle Assembly Building, and associated launch systems.",
+      "properties": {
+        "location": "Kennedy Space Center, FL"
+      },
+      "source": {
+        "name": "NASA EGS",
+        "url": "https://www.nasa.gov/exploration-ground-systems/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "comp-core-stage",
+      "type": "component",
+      "label": "SLS Core Stage",
+      "description": "Largest element of SLS, standing 212 feet tall and holding 733,000 gallons of cryogenic propellant feeding four RS-25 engines.",
+      "properties": {
+        "height_ft": 212,
+        "propellant_gallons": 733000,
+        "engines": 4
+      },
+      "source": {
+        "name": "NASA SLS Core Stage",
+        "url": "https://www.nasa.gov/reference/space-launch-system/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "comp-rs25",
+      "type": "component",
+      "label": "RS-25 Engine",
+      "description": "Aerojet Rocketdyne liquid hydrogen/oxygen engine, adapted from the Space Shuttle Main Engine, producing 512,000 lbf of thrust each.",
+      "properties": {
+        "thrust_lbf": 512000,
+        "fuel": "LH2/LOX",
+        "heritage": "Space Shuttle Main Engine"
+      },
+      "source": {
+        "name": "Aerojet Rocketdyne RS-25",
+        "url": "https://www.nasa.gov/humans-in-space/rs-25-engines/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "comp-srb",
+      "type": "component",
+      "label": "Solid Rocket Boosters (5-segment)",
+      "description": "Twin 5-segment solid rocket boosters derived from the Space Shuttle program, providing over 75% of total thrust at liftoff.",
+      "properties": {
+        "segments": 5,
+        "thrust_pct_liftoff": 75,
+        "quantity": 2
+      },
+      "source": {
+        "name": "Northrop Grumman SRB",
+        "url": "https://www.northropgrumman.com/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "comp-icps",
+      "type": "component",
+      "label": "Interim Cryogenic Propulsion Stage (ICPS)",
+      "description": "Upper stage powered by a single RL10 engine providing trans-lunar injection after SLS core stage separation.",
+      "properties": {
+        "engine": "RL10B-2",
+        "fuel": "LH2/LOX"
+      },
+      "source": {
+        "name": "ULA ICPS",
+        "url": "https://www.ulalaunch.com/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "comp-esm",
+      "type": "component",
+      "label": "European Service Module (ESM)",
+      "description": "Built by Airbus Defence and Space for ESA, the ESM provides propulsion, power, thermal control, and consumable storage for the Orion crew module.",
+      "properties": {
+        "main_engine": "Orbital Maneuvering System (OMS-E)",
+        "solar_array_wings": 4
+      },
+      "source": {
+        "name": "ESA European Service Module",
+        "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Orion/European_Service_Module",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "comp-crew-module",
+      "type": "component",
+      "label": "Orion Crew Module",
+      "description": "Pressurized capsule housing astronauts during launch, transit, and re-entry with an advanced heat shield rated for lunar-return velocities.",
+      "properties": {
+        "heat_shield": "AVCOAT ablator",
+        "diameter_m": 5.0
+      },
+      "source": {
+        "name": "NASA Orion Crew Module",
+        "url": "https://www.nasa.gov/reference/orion-spacecraft/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "comp-las",
+      "type": "component",
+      "label": "Launch Abort System (LAS)",
+      "description": "Emergency escape system atop the Orion capsule capable of pulling the crew module away from a failing rocket within milliseconds.",
+      "properties": {
+        "abort_motor_thrust_lbf": 400000,
+        "jettison_altitude_ft": 300000
+      },
+      "source": {
+        "name": "NASA LAS Overview",
+        "url": "https://www.nasa.gov/reference/orion-spacecraft/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "comp-mobile-launcher",
+      "type": "component",
+      "label": "Mobile Launcher 1 (ML-1)",
+      "description": "Tower and platform structure that supports SLS/Orion during assembly and launch, housing umbilical connections and crew access arm.",
+      "properties": {
+        "height_ft": 380,
+        "weight_million_lbs": 10.6
+      },
+      "source": {
+        "name": "NASA Mobile Launcher",
+        "url": "https://www.nasa.gov/exploration-ground-systems/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "org-nasa",
+      "type": "organization",
+      "label": "NASA",
+      "description": "National Aeronautics and Space Administration — lead agency for the Artemis program.",
+      "properties": {
+        "role": "Program lead",
+        "headquarters": "Washington, D.C."
+      },
+      "source": {
+        "name": "NASA About",
+        "url": "https://www.nasa.gov/about/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "org-boeing",
+      "type": "organization",
+      "label": "Boeing",
+      "description": "Prime contractor for the SLS Core Stage, responsible for design, manufacture, and integration.",
+      "properties": {
+        "role": "SLS Core Stage Prime",
+        "facility": "Michoud Assembly Facility, New Orleans, LA"
+      },
+      "source": {
+        "name": "Boeing SLS",
+        "url": "https://www.boeing.com/space/space-launch-system",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "org-lockheed",
+      "type": "organization",
+      "label": "Lockheed Martin",
+      "description": "Prime contractor for the Orion Multi-Purpose Crew Vehicle.",
+      "properties": {
+        "role": "Orion Prime",
+        "facility": "Denver, CO"
+      },
+      "source": {
+        "name": "Lockheed Martin Orion",
+        "url": "https://www.lockheedmartin.com/en-us/products/orion.html",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "org-northrop",
+      "type": "organization",
+      "label": "Northrop Grumman",
+      "description": "Manufacturer of the twin 5-segment solid rocket boosters for SLS.",
+      "properties": {
+        "role": "SRB Manufacturer",
+        "facility": "Promontory, UT"
+      },
+      "source": {
+        "name": "Northrop Grumman",
+        "url": "https://www.northropgrumman.com/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "org-aerojet",
+      "type": "organization",
+      "label": "Aerojet Rocketdyne (L3Harris)",
+      "description": "Manufacturer of the RS-25 engines and RL10 upper-stage engine used across SLS configurations.",
+      "properties": {
+        "role": "Engine Manufacturer",
+        "facility": "Stennis Space Center, MS"
+      },
+      "source": {
+        "name": "Aerojet Rocketdyne",
+        "url": "https://www.l3harris.com/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "org-ula",
+      "type": "organization",
+      "label": "United Launch Alliance (ULA)",
+      "description": "Manufacturer of the Interim Cryogenic Propulsion Stage (ICPS) derived from the Delta IV upper stage.",
+      "properties": {
+        "role": "ICPS Manufacturer",
+        "facility": "Decatur, AL"
+      },
+      "source": {
+        "name": "ULA",
+        "url": "https://www.ulalaunch.com/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "org-esa",
+      "type": "organization",
+      "label": "European Space Agency (ESA)",
+      "description": "International partner providing the European Service Module for Orion.",
+      "properties": {
+        "role": "ESM Provider",
+        "headquarters": "Paris, France"
+      },
+      "source": {
+        "name": "ESA",
+        "url": "https://www.esa.int/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "org-airbus",
+      "type": "organization",
+      "label": "Airbus Defence and Space",
+      "description": "Prime contractor to ESA for the design and manufacture of the European Service Module.",
+      "properties": {
+        "role": "ESM Prime Contractor",
+        "facility": "Bremen, Germany"
+      },
+      "source": {
+        "name": "Airbus ESM",
+        "url": "https://www.airbus.com/en/space/exploration/european-service-module",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "org-jacobs",
+      "type": "organization",
+      "label": "Jacobs (TOSC)",
+      "description": "Lead contractor for Test and Operations Support Contract at Kennedy Space Center, supporting EGS.",
+      "properties": {
+        "role": "Ground Operations Support",
+        "contract": "TOSC"
+      },
+      "source": {
+        "name": "Jacobs TOSC",
+        "url": "https://www.jacobs.com/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "contract-sls-boeing",
+      "type": "contract",
+      "label": "SLS Core Stage Contract",
+      "description": "Cost-plus contract between NASA and Boeing for design, development, test, and production of the SLS Core Stage.",
+      "properties": {
+        "type": "Cost-plus-award-fee",
+        "estimated_value": "$8.9B (through Artemis III)",
+        "nasa_center": "Marshall Space Flight Center"
+      },
+      "source": {
+        "name": "NASA OIG Report 2022",
+        "url": "https://oig.nasa.gov/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "contract-orion-lockheed",
+      "type": "contract",
+      "label": "Orion MPCV Contract",
+      "description": "Prime contract between NASA and Lockheed Martin for the Orion spacecraft development and production.",
+      "properties": {
+        "type": "Cost-plus-award-fee",
+        "estimated_value": "$16.7B (through Artemis V+ lifetime)",
+        "nasa_center": "Johnson Space Center"
+      },
+      "source": {
+        "name": "NASA OIG Artemis Costs 2021",
+        "url": "https://oig.nasa.gov/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "contract-egs-jacobs",
+      "type": "contract",
+      "label": "Test and Operations Support Contract (TOSC)",
+      "description": "Contract for launch operations, processing, and support services at Kennedy Space Center.",
+      "properties": {
+        "type": "Cost-plus-award-fee",
+        "nasa_center": "Kennedy Space Center"
+      },
+      "source": {
+        "name": "NASA KSC TOSC",
+        "url": "https://www.nasa.gov/kennedy/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "contract-srb-northrop",
+      "type": "contract",
+      "label": "SLS Booster Contract",
+      "description": "Contract between NASA and Northrop Grumman for the 5-segment solid rocket boosters.",
+      "properties": {
+        "type": "Cost-plus-award-fee",
+        "nasa_center": "Marshall Space Flight Center"
+      },
+      "source": {
+        "name": "NASA MSFC",
+        "url": "https://www.nasa.gov/marshall/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "contract-esm-esa",
+      "type": "contract",
+      "label": "ESM Barter Agreement",
+      "description": "International agreement where ESA provides the European Service Module in exchange for ISS operating cost offsets.",
+      "properties": {
+        "type": "International barter/in-kind",
+        "parties": "NASA / ESA"
+      },
+      "source": {
+        "name": "ESA-NASA Agreement",
+        "url": "https://www.esa.int/",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "source-oig-2022",
+      "type": "source",
+      "label": "NASA OIG Artemis Report (2022)",
+      "description": "Office of Inspector General audit of Artemis program costs, schedules, and contractor performance.",
+      "properties": {
+        "publication_date": "2022-03-01",
+        "document_type": "Audit Report"
+      },
+      "source": {
+        "name": "NASA OIG",
+        "url": "https://oig.nasa.gov/docs/IG-22-003.pdf",
+        "retrieved": "2025-06-30"
+      }
+    },
+    {
+      "id": "source-nasa-factsheet",
+      "type": "source",
+      "label": "NASA Artemis Fact Sheet",
+      "description": "Official NASA fact sheet covering mission objectives, vehicle specs, and timeline for Artemis II.",
+      "properties": {
+        "publication_date": "2024-01-01",
+        "document_type": "Fact Sheet"
+      },
+      "source": {
+        "name": "NASA",
+        "url": "https://www.nasa.gov/mission/artemis-ii/",
+        "retrieved": "2025-06-30"
+      }
+    }
+  ],
+  "edges": [
+    { "id": "e1",  "source": "mission-artemis2", "target": "system-sls",           "relationship": "uses",           "label": "launches on" },
+    { "id": "e2",  "source": "mission-artemis2", "target": "system-orion",          "relationship": "uses",           "label": "carries crew in" },
+    { "id": "e3",  "source": "mission-artemis2", "target": "system-egss",           "relationship": "uses",           "label": "launched from" },
+    { "id": "e4",  "source": "system-sls",       "target": "comp-core-stage",       "relationship": "includes",       "label": "core stage" },
+    { "id": "e5",  "source": "system-sls",       "target": "comp-srb",              "relationship": "includes",       "label": "boosters" },
+    { "id": "e6",  "source": "system-sls",       "target": "comp-icps",             "relationship": "includes",       "label": "upper stage" },
+    { "id": "e7",  "source": "comp-core-stage",  "target": "comp-rs25",             "relationship": "includes",       "label": "powered by" },
+    { "id": "e8",  "source": "system-orion",     "target": "comp-crew-module",      "relationship": "includes",       "label": "crew capsule" },
+    { "id": "e9",  "source": "system-orion",     "target": "comp-esm",              "relationship": "includes",       "label": "service module" },
+    { "id": "e10", "source": "system-orion",     "target": "comp-las",              "relationship": "includes",       "label": "abort system" },
+    { "id": "e11", "source": "system-egss",      "target": "comp-mobile-launcher",  "relationship": "includes",       "label": "launch platform" },
+    { "id": "e12", "source": "comp-core-stage",  "target": "org-boeing",            "relationship": "contractor",     "label": "built by" },
+    { "id": "e13", "source": "comp-rs25",        "target": "org-aerojet",           "relationship": "contractor",     "label": "manufactured by" },
+    { "id": "e14", "source": "comp-srb",         "target": "org-northrop",          "relationship": "contractor",     "label": "manufactured by" },
+    { "id": "e15", "source": "comp-icps",        "target": "org-ula",               "relationship": "contractor",     "label": "built by" },
+    { "id": "e16", "source": "comp-crew-module", "target": "org-lockheed",          "relationship": "contractor",     "label": "built by" },
+    { "id": "e17", "source": "comp-esm",         "target": "org-airbus",            "relationship": "contractor",     "label": "built by" },
+    { "id": "e18", "source": "comp-las",         "target": "org-lockheed",          "relationship": "contractor",     "label": "integrated by" },
+    { "id": "e19", "source": "comp-mobile-launcher", "target": "org-jacobs",        "relationship": "supports",       "label": "operated by" },
+    { "id": "e20", "source": "org-boeing",       "target": "contract-sls-boeing",   "relationship": "contract",       "label": "under" },
+    { "id": "e21", "source": "org-lockheed",     "target": "contract-orion-lockheed","relationship": "contract",      "label": "under" },
+    { "id": "e22", "source": "org-jacobs",       "target": "contract-egs-jacobs",   "relationship": "contract",       "label": "under" },
+    { "id": "e23", "source": "org-northrop",     "target": "contract-srb-northrop", "relationship": "contract",       "label": "under" },
+    { "id": "e24", "source": "org-esa",          "target": "org-airbus",            "relationship": "partnered_with", "label": "contracted" },
+    { "id": "e25", "source": "org-esa",          "target": "contract-esm-esa",      "relationship": "contract",       "label": "under" },
+    { "id": "e26", "source": "org-nasa",         "target": "mission-artemis2",      "relationship": "supports",       "label": "manages" },
+    { "id": "e27", "source": "org-nasa",         "target": "org-esa",               "relationship": "partnered_with", "label": "international partner" },
+    { "id": "e28", "source": "contract-sls-boeing",    "target": "source-oig-2022", "relationship": "sourced_from",   "label": "referenced in" },
+    { "id": "e29", "source": "contract-orion-lockheed","target": "source-oig-2022", "relationship": "sourced_from",   "label": "referenced in" },
+    { "id": "e30", "source": "mission-artemis2", "target": "source-nasa-factsheet", "relationship": "sourced_from",   "label": "described in" }
+  ]
+}
